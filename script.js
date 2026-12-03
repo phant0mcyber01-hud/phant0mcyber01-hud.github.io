@@ -130,6 +130,32 @@ export async function purchase(itemId: string, userId: string) {
     return tx.order.create({ data: { userId, itemId: item.id } });
   });
 }`
+  },
+  {
+    id: "classcheck",
+    category: ["fullstack", "backend"],
+    kicker: "EdTech · GPS Anti-Spoofing · PWA + Android",
+    title: "ClassCheck — Школьный Табель",
+    short: "Система учёта рабочего времени учителей: серверная GPS-геозона (50–150 м), защита от подмены координат, Face ID / Touch ID (WebAuthn), импорт из Excel/Word и консоль разработчика.",
+    tags: ["React 18", "TypeScript", "Supabase RLS", "Flutter", "WebAuthn"],
+    repo: `${GH}/ClassCheck`,
+    images: ["classcheck_1", "classcheck_2", "classcheck_3", "classcheck_4", "classcheck_5"],
+    desc: "Кроссплатформенная система контроля присутствия сотрудников школы (Web PWA на iOS/Desktop + нативный Flutter Android APK) с жёсткой изоляцией школ через PostgreSQL RLS.",
+    features: [
+      "GPS-геозона и анти-спуфинг: серверная проверка по формуле Хаверсина, 3 замера за 5 сек и блокировка Mock Location",
+      "Биометрия на iOS и Android: нативный WebAuthn (Face ID / Touch ID / отпечаток) и связка ключей",
+      "Массовый импорт списков из .xlsx, .docx и Google Таблиц с автогенерацией логинов и выгрузкой ведомости",
+      "PostgreSQL RLS изоляция школ, маскировка ПДн и встроенная консоль аудита /dev"
+    ],
+    code: `-- Серверная проверка геозоны (Haversine + Anti-Spoof)
+SELECT id,
+  6371000 * 2 * ASIN(SQRT(
+    POWER(SIN(RADIANS(lat - school_lat) / 2), 2) +
+    COS(RADIANS(school_lat)) * COS(RADIANS(lat)) *
+    POWER(SIN(RADIANS(lng - school_lng) / 2), 2)
+  )) AS distance_m
+FROM schools WHERE id = auth_school_id();
+-- Отметка отклоняется на уровне Postgres, если distance_m > radius_m`
   }
 ];
 
