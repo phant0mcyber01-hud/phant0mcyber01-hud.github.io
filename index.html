@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Phant0m — Backend & CyberSec Engineer</title>
-  <meta name="description" content="Портфолио Phant0m: Highload Backend, System Design, практическая кибербезопасность и Telegram Mini Apps. Реальные проекты со скриншотами.">
+  <title>Phant0m — Fullstack, Telegram &amp; CyberSec Developer</title>
+  <meta name="description" content="Разработка Telegram-ботов, Mini Apps, Web/SaaS-приложений под ключ и экспресс-аудит безопасности. Реальные кейсы со скриншотами. RU / EN.">
   <meta name="theme-color" content="#08090a">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%2300e0ff'/><stop offset='1' stop-color='%237c5cff'/></linearGradient></defs><rect width='100' height='100' rx='24' fill='%2308090a'/><path d='M32 24h22c13.8 0 24 10.2 24 24s-10.2 24-24 24H46v8H32V24zm14 12v24h8c6.6 0 11-5.4 11-12s-4.4-12-11-12h-8z' fill='url(%23g)'/></svg>">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Phant0m — Backend & CyberSec Engineer">
-  <meta property="og:description" content="Highload Backend, System Design, CyberSec, Telegram Mini Apps. Инженерные кейсы со скриншотами и архитектурой.">
+  <meta property="og:title" content="Phant0m — Fullstack, Telegram & CyberSec Developer">
+  <meta property="og:description" content="Telegram bots, Mini Apps, Web/SaaS systems & security audits. Real production projects with screenshots. RU / EN.">
   <meta property="og:url" content="https://phant0mcyber01-hud.github.io/">
-  <meta property="og:image" content="https://phant0mcyber01-hud.github.io/assets/projects/urban_1.jpg">
+  <meta property="og:image" content="https://phant0mcyber01-hud.github.io/assets/projects/vanguard_1.png">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,23 +26,28 @@
   <!-- ============ NAV ============ -->
   <header class="nav" id="nav">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Phant0m — на главную">
+      <a href="#top" class="brand" aria-label="Phant0m — home">
         <span class="brand-mark">P</span>
         <span class="brand-name">Phant0m</span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Основная навигация">
-        <a href="#projects">Проекты</a>
-        <a href="#approach">Подход</a>
-        <a href="#stack">Стек</a>
-        <a href="#channel">Канал</a>
+        <a href="#projects" data-i18n="nav.projects">Проекты</a>
+        <a href="#services" data-i18n="nav.services">Услуги</a>
+        <a href="#approach" data-i18n="nav.approach">Подход</a>
+        <a href="#stack" data-i18n="nav.stack">Стек</a>
+        <a href="#channel" data-i18n="nav.channel">Канал</a>
         <a href="https://github.com/phant0mcyber01-hud" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://t.me/phant0m_BIO_channel" target="_blank" rel="noopener" class="nav-mobile-tg">Telegram-канал →</a>
+        <a href="https://t.me/whoami_user01" target="_blank" rel="noopener" class="nav-mobile-tg" data-i18n="nav.mobileCta">Заказать проект →</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="https://t.me/phant0m_BIO_channel" target="_blank" rel="noopener" class="btn btn-sm btn-light">
-          Telegram-канал
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="https://t.me/whoami_user01" target="_blank" rel="noopener" class="btn btn-sm btn-light" data-i18n="nav.cta">
+          Обсудить задачу
         </a>
         <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
           <span></span><span></span>
@@ -63,59 +68,59 @@
       </div>
 
       <div class="container hero-inner">
-        <a href="https://t.me/phant0m_BIO_channel" target="_blank" rel="noopener" class="pill reveal">
+        <a href="https://t.me/whoami_user01" target="_blank" rel="noopener" class="pill reveal">
           <span class="pill-dot"></span>
-          Новое в канале: Cloud SSRF и кража IAM-токенов
+          <span data-i18n="hero.pill">Открыт к заказам · Telegram-боты, Mini Apps, Web и аудит</span>
           <span class="pill-arrow">→</span>
         </a>
 
-        <h1 class="hero-title reveal">
-          Строю бэкенды,<br>
-          <span class="text-gradient">которые сложно сломать.</span>
+        <h1 class="hero-title reveal" data-i18n-html="hero.title">
+          Запускаю продукты,<br>
+          <span class="text-gradient">которые работают и защищены.</span>
         </h1>
 
-        <p class="hero-sub reveal">
-          Backend &amp; CyberSec Engineer. Проектирую отказоустойчивые системы, Telegram-экосистемы
-          и инструменты практической безопасности — с тысячами тестов и защитой на уровне архитектуры.
+        <p class="hero-sub reveal" data-i18n="hero.sub">
+          Собираю под ключ Telegram-ботов, Mini Apps, веб-сервисы и инструменты безопасности.
+          Понятные сроки, чистый UX, автотесты и защита от дыр — без воды и лишней сложности.
         </p>
 
         <div class="hero-cta reveal">
-          <a href="#projects" class="btn btn-primary">Смотреть проекты</a>
-          <a href="https://t.me/whoami_user01" target="_blank" rel="noopener" class="btn btn-ghost">
-            Связаться
-            <span class="kbd">@whoami_user01</span>
+          <a href="#services" class="btn btn-primary" data-i18n="hero.ctaPrimary">Услуги и цены</a>
+          <a href="#projects" class="btn btn-ghost" data-i18n-html="hero.ctaSecondary">
+            Смотреть кейсы
+            <span class="kbd">8</span>
           </a>
         </div>
 
         <div class="hero-stats reveal">
-          <div class="stat"><span class="stat-num" data-count="6">6</span><span class="stat-label">продакшн-проектов</span></div>
-          <div class="stat"><span class="stat-num" data-count="3700" data-suffix="+">3 700+</span><span class="stat-label">автотестов</span></div>
-          <div class="stat"><span class="stat-num" data-count="21">21</span><span class="stat-label">скриншот в галерее</span></div>
-          <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">сайт и канал онлайн</span></div>
+          <div class="stat"><span class="stat-num" data-count="8">8</span><span class="stat-label" data-i18n="stats.projects">готовых проектов</span></div>
+          <div class="stat"><span class="stat-num" data-count="3700" data-suffix="+">3 700+</span><span class="stat-label" data-i18n="stats.tests">автотестов</span></div>
+          <div class="stat"><span class="stat-num" data-count="33">33</span><span class="stat-label" data-i18n="stats.shots">скриншота в галерее</span></div>
+          <div class="stat"><span class="stat-num">RU / EN</span><span class="stat-label" data-i18n="stats.lang">работаю по всему миру</span></div>
         </div>
       </div>
 
-      <!-- Product window (Linear-style) -->
+      <!-- Product window -->
       <div class="container">
         <div class="showcase reveal" id="showcase">
           <div class="window">
             <div class="window-bar">
               <span class="wdot"></span><span class="wdot"></span><span class="wdot"></span>
-              <span class="window-title">urban — city-os / control-center</span>
+              <span class="window-title">vanguard — appsec-studio / dashboard</span>
             </div>
-            <img src="assets/projects/urban_1.jpg" alt="URBAN City OS — центр управления" class="window-img">
+            <img src="assets/projects/vanguard_1.png" alt="Vanguard Studio — AppSec dashboard" class="window-img">
           </div>
           <div class="float-card fc-1">
             <span class="fc-icon">🛡</span>
-            <div><b>Secure Boot + A/B</b><small>подписанные обновления</small></div>
+            <div><b data-i18n="float.f1t">Zero Secret Leaks</b><small data-i18n="float.f1s">локальное маскирование ключей</small></div>
           </div>
           <div class="float-card fc-2">
             <span class="fc-icon ok">✓</span>
-            <div><b>583 теста</b><small>все проходят</small></div>
+            <div><b data-i18n="float.f2t">3 700+ тестов</b><small data-i18n="float.f2s">стабильный продакшн</small></div>
           </div>
           <div class="float-card fc-3">
-            <span class="fc-icon">↺</span>
-            <div><b>Автооткат</b><small>при сбое связи</small></div>
+            <span class="fc-icon">⚡</span>
+            <div><b data-i18n="float.f3t">От 2 дней</b><small data-i18n="float.f3s">до первого рабочего MVP</small></div>
           </div>
         </div>
       </div>
@@ -124,12 +129,12 @@
     <!-- ============ MARQUEE ============ -->
     <section class="marquee" aria-label="Технологии">
       <div class="marquee-track">
-        <span>Python</span><span>FastAPI</span><span>TypeScript</span><span>Next.js</span><span>Go</span>
-        <span>PostgreSQL</span><span>SQLite WAL</span><span>Redis</span><span>Docker</span><span>Telegram Mini Apps</span>
-        <span>AES-256</span><span>Outbox Pattern</span><span>WebSockets</span><span>Prisma</span><span>GitHub Actions</span>
-        <span>Python</span><span>FastAPI</span><span>TypeScript</span><span>Next.js</span><span>Go</span>
-        <span>PostgreSQL</span><span>SQLite WAL</span><span>Redis</span><span>Docker</span><span>Telegram Mini Apps</span>
-        <span>AES-256</span><span>Outbox Pattern</span><span>WebSockets</span><span>Prisma</span><span>GitHub Actions</span>
+        <span>Telegram Bots</span><span>Mini Apps</span><span>Python · FastAPI</span><span>Next.js · React</span><span>TypeScript</span>
+        <span>Rust</span><span>Supabase RLS</span><span>PostgreSQL</span><span>SQLite WAL</span><span>Docker</span>
+        <span>AI Agents</span><span>Security Audits</span><span>WebAuthn · Face ID</span><span>AES-256</span><span>GitHub Actions</span>
+        <span>Telegram Bots</span><span>Mini Apps</span><span>Python · FastAPI</span><span>Next.js · React</span><span>TypeScript</span>
+        <span>Rust</span><span>Supabase RLS</span><span>PostgreSQL</span><span>SQLite WAL</span><span>Docker</span>
+        <span>AI Agents</span><span>Security Audits</span><span>WebAuthn · Face ID</span><span>AES-256</span><span>GitHub Actions</span>
       </div>
     </section>
 
@@ -137,16 +142,17 @@
     <section class="section" id="projects">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">01 — Проекты</span>
-          <h2 class="section-title">Инженерные кейсы,<br><span class="muted">а не учебные to-do листы.</span></h2>
-          <p class="section-sub">Каждый проект — с галереей реальных скриншотов, ключевыми решениями и фрагментом архитектуры.</p>
+          <span class="eyebrow" data-i18n="projects.eyebrow">01 — Проекты</span>
+          <h2 class="section-title" data-i18n-html="projects.title">Живые продукты,<br><span class="muted">а не учебные примеры.</span></h2>
+          <p class="section-sub" data-i18n="projects.sub">От систем учёта для бизнеса и Telegram Mini Apps до кроссплатформенных инструментов безопасности. Нажми на любую карточку, чтобы открыть галерею.</p>
         </div>
 
         <div class="tabs reveal" role="tablist" id="filterTabs">
-          <button class="tab active" data-filter="all" role="tab">Все</button>
-          <button class="tab" data-filter="backend" role="tab">Backend</button>
-          <button class="tab" data-filter="telegram" role="tab">Telegram</button>
-          <button class="tab" data-filter="fullstack" role="tab">Fullstack</button>
+          <button class="tab active" data-filter="all" role="tab" data-i18n="tabs.all">Все</button>
+          <button class="tab" data-filter="telegram" role="tab" data-i18n="tabs.telegram">Telegram</button>
+          <button class="tab" data-filter="fullstack" role="tab" data-i18n="tabs.fullstack">Web &amp; SaaS</button>
+          <button class="tab" data-filter="security" role="tab" data-i18n="tabs.security">Security</button>
+          <button class="tab" data-filter="backend" role="tab" data-i18n="tabs.backend">Backend</button>
           <span class="tab-indicator" aria-hidden="true"></span>
         </div>
 
@@ -154,12 +160,48 @@
       </div>
     </section>
 
-    <!-- ============ APPROACH (Notion-like modules) ============ -->
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="services.eyebrow">02 — Услуги и цены</span>
+          <h2 class="section-title" data-i18n-html="services.title">Понятный результат,<br><span class="muted">прозрачные сроки и бюджет.</span></h2>
+          <p class="section-sub" data-i18n="services.sub">Вам не нужно разбираться в стеке — вы ставите бизнес-задачу, я выдаю рабочий продукт с деплоем и поддержкой.</p>
+        </div>
+
+        <div class="services" id="servicesGrid"><!-- rendered by script.js --></div>
+
+        <div class="process-grid reveal">
+          <div class="process-step">
+            <span class="fn-step">1</span>
+            <h4 data-i18n="process.p1t">Короткий бриф за 15 мин</h4>
+            <p data-i18n="process.p1d">Уточняем цель, бюджет и сроки. Даю честную оценку до старта — без скрытых доплат.</p>
+          </div>
+          <div class="process-step">
+            <span class="fn-step">2</span>
+            <h4 data-i18n="process.p2t">Рабочее демо каждые 1–2 дня</h4>
+            <p data-i18n="process.p2d">Не пропадаю на недели: показываю живую ссылку или тестового бота, правки вносятся по ходу.</p>
+          </div>
+          <div class="process-step">
+            <span class="fn-step">3</span>
+            <h4 data-i18n="process.p3t">Запуск, код и гарантия</h4>
+            <p data-i18n="process.p3d">Деплой на ваш сервер/облако, проверка безопасности, передача исходников и помощь после релиза.</p>
+          </div>
+        </div>
+
+        <div class="services-note reveal">
+          <span data-i18n-html="services.note">Есть небольшая задача, правка бага или нестандартная идея? <b>Напишите напрямую — отвечу с планом и ценой.</b></span>
+          <a href="https://t.me/whoami_user01" target="_blank" rel="noopener" class="btn btn-sm btn-light" data-i18n="services.noteBtn">Написать @whoami_user01 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APPROACH ============ -->
     <section class="section" id="approach">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">02 — Подход</span>
-          <h2 class="section-title">Безопасность — это не фича.<br><span class="muted">Это фундамент.</span></h2>
+          <span class="eyebrow" data-i18n="approach.eyebrow">03 — Подход</span>
+          <h2 class="section-title" data-i18n-html="approach.title">Безопасность — это не фича.<br><span class="muted">Это фундамент.</span></h2>
         </div>
 
         <div class="modules">
@@ -167,46 +209,46 @@
             <div class="module-icon i-cyan">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8.4-8 9-4.6-.6-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg>
             </div>
-            <h3>Security by design</h3>
-            <p>Подписанные команды, WireGuard, валидация initData, шифрование полей AES-256. Угрозы моделируются до первой строчки кода.</p>
+            <h3 data-i18n="approach.m1t">Security by design</h3>
+            <p data-i18n="approach.m1d">Проверка Telegram initData, изоляция прав (RBAC / RLS), защита от двойных списаний и шифрование данных AES-256.</p>
           </article>
           <article class="module reveal spot">
             <div class="module-icon i-violet">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4"/></svg>
             </div>
-            <h3>Отказоустойчивость</h3>
-            <p>Outbox Pattern, ретраи, автооткаты и деградация без потери данных. Система возвращается в безопасное состояние сама.</p>
+            <h3 data-i18n="approach.m2t">Отказоустойчивость</h3>
+            <p data-i18n="approach.m2d">Outbox Pattern, ретраи и автооткаты: заказы, уведомления и платежи не теряются при сбоях сети или сторонних API.</p>
           </article>
           <article class="module reveal spot">
             <div class="module-icon i-green">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/></svg>
             </div>
-            <h3>Тесты как контракт</h3>
-            <p>1 000+ тестов на проект: финансовая логика, гонки, граничные сценарии. Зелёный CI — обязательное условие релиза.</p>
+            <h3 data-i18n="approach.m3t">Тесты как контракт</h3>
+            <p data-i18n="approach.m3d">Проверяю финансовую логику, гонки запросов и граничные сценарии автотестами до передачи заказчику.</p>
           </article>
           <article class="module reveal spot">
             <div class="module-icon i-amber">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h3M8 17h6"/></svg>
             </div>
-            <h3>Простая архитектура</h3>
-            <p>Модульный монолит вместо зоопарка микросервисов, пока это оправдано. Меньше движущихся частей — меньше поверхность атаки.</p>
+            <h3 data-i18n="approach.m4t">Простая архитектура</h3>
+            <p data-i18n="approach.m4d">Делаю надёжно и без оверинжиниринга: дешевле в хостинге, быстрее в запуске и проще поддерживать.</p>
           </article>
         </div>
 
-        <!-- Stripe-like flow diagram -->
+        <!-- Flow diagram -->
         <div class="flow reveal">
           <div class="flow-head">
-            <span class="eyebrow">Как проходит запрос</span>
-            <h3>Путь команды в URBAN — от оператора до перекрёстка</h3>
+            <span class="eyebrow" data-i18n="flow.eyebrow">Пример архитектуры</span>
+            <h3 data-i18n="flow.title">Путь команды в URBAN — от оператора до контроллера</h3>
           </div>
           <div class="flow-track">
-            <div class="flow-node"><span class="fn-step">1</span><b>Оператор</b><small>RBAC + журнал</small></div>
+            <div class="flow-node"><span class="fn-step">1</span><b data-i18n="flow.n1t">Оператор</b><small data-i18n="flow.n1s">RBAC + журнал</small></div>
             <div class="flow-line"><span class="flow-pulse"></span></div>
-            <div class="flow-node"><span class="fn-step">2</span><b>Подпись</b><small>команда со сроком</small></div>
+            <div class="flow-node"><span class="fn-step">2</span><b data-i18n="flow.n2t">Подпись</b><small data-i18n="flow.n2s">команда с TTL</small></div>
             <div class="flow-line"><span class="flow-pulse"></span></div>
-            <div class="flow-node"><span class="fn-step">3</span><b>Gateway</b><small>WireGuard-туннель</small></div>
+            <div class="flow-node"><span class="fn-step">3</span><b data-i18n="flow.n3t">Gateway</b><small data-i18n="flow.n3s">WireGuard-туннель</small></div>
             <div class="flow-line"><span class="flow-pulse"></span></div>
-            <div class="flow-node accent"><span class="fn-step">4</span><b>Edge-контроллер</b><small>проверка + откат</small></div>
+            <div class="flow-node accent"><span class="fn-step">4</span><b data-i18n="flow.n4t">Edge-узел</b><small data-i18n="flow.n4s">проверка + откат</small></div>
           </div>
         </div>
       </div>
@@ -216,26 +258,26 @@
     <section class="section" id="stack">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">03 — Стек</span>
-          <h2 class="section-title">Инструменты,<br><span class="muted">проверенные продакшеном.</span></h2>
+          <span class="eyebrow" data-i18n="stack.eyebrow">04 — Стек</span>
+          <h2 class="section-title" data-i18n-html="stack.title">Инструменты,<br><span class="muted">проверенные продакшеном.</span></h2>
         </div>
 
         <div class="stack">
           <div class="stack-col reveal spot">
-            <h4><span class="sdot c1"></span>Core Backend</h4>
-            <ul><li>Python · FastAPI · AsyncIO</li><li>TypeScript · Node.js · Next.js</li><li>Go — утилиты и сервисы</li><li>DDD · Modular Monolith</li></ul>
+            <h4><span class="sdot c1"></span><span data-i18n="stack.c1">Backend &amp; Bots</span></h4>
+            <ul id="stackC1"><li>Python · FastAPI · AsyncIO</li><li>aiogram 3 · Telegram Mini Apps</li><li>Node.js · TypeScript · Next.js</li><li>Rust &amp; Go — CLI и ядра</li></ul>
           </div>
           <div class="stack-col reveal spot">
-            <h4><span class="sdot c2"></span>CyberSec</h4>
-            <ul><li>Аудит сессий и токенов</li><li>PoC уязвимостей · SSRF · RCE</li><li>HMAC initData · WireGuard</li><li>Шифрование AES-256</li></ul>
+            <h4><span class="sdot c2"></span><span data-i18n="stack.c2">CyberSec &amp; Audits</span></h4>
+            <ul id="stackC2"><li>SAST / SCA / Secrets (Semgrep, Trivy)</li><li>IDOR, RLS, SQLi, XSS, SSRF</li><li>HMAC initData · JWT · WebAuthn</li><li>AES-256 · WireGuard</li></ul>
           </div>
           <div class="stack-col reveal spot">
-            <h4><span class="sdot c3"></span>Data</h4>
-            <ul><li>PostgreSQL · Redis</li><li>SQLite WAL (high concurrency)</li><li>Prisma · SQLAlchemy</li><li>Outbox · миграции</li></ul>
+            <h4><span class="sdot c3"></span><span data-i18n="stack.c3">Data &amp; AI</span></h4>
+            <ul id="stackC3"><li>PostgreSQL · Supabase RLS</li><li>SQLite WAL · Redis</li><li>Prisma · SQLAlchemy · Alembic</li><li>Gemini / OpenAI API &amp; AI Agents</li></ul>
           </div>
           <div class="stack-col reveal spot">
-            <h4><span class="sdot c4"></span>Reliability</h4>
-            <ul><li>Pytest · Vitest</li><li>Docker · GitHub Actions</li><li>Нагрузочные тесты Locust</li><li>Строгая типизация</li></ul>
+            <h4><span class="sdot c4"></span><span data-i18n="stack.c4">Deploy &amp; QA</span></h4>
+            <ul id="stackC4"><li>Pytest · Vitest · Playwright</li><li>Docker · Linux · Netlify / Vercel</li><li>Electron Desktop (Win/Mac/Linux)</li><li>CI/CD GitHub Actions</li></ul>
           </div>
         </div>
       </div>
@@ -245,41 +287,22 @@
     <section class="section" id="channel">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">04 — Telegram-канал</span>
-          <h2 class="section-title">Разборы эксплойтов<br><span class="muted">и архитектуры без воды.</span></h2>
-          <p class="section-sub">60% практической кибербезопасности, 40% Highload и System Design. Свежие посты:</p>
+          <span class="eyebrow" data-i18n="channel.eyebrow">05 — Telegram-канал</span>
+          <h2 class="section-title" data-i18n-html="channel.title">Разборы уязвимостей<br><span class="muted">и архитектуры без воды.</span></h2>
+          <p class="section-sub" data-i18n="channel.sub">Веду авторский канал @phant0m_BIO_channel: 0-day разборы, AI-инструменты, open-source утилиты и System Design.</p>
         </div>
 
-        <div class="posts">
-          <a class="post reveal spot" href="https://t.me/phant0m_BIO_channel/49" target="_blank" rel="noopener">
-            <span class="post-tag t-red">#эксплойт</span>
-            <h3>Cloud SSRF: как одна строка кода отдаёт IAM-токены облака</h3>
-            <p>169.254.169.254, IMDSv2, обход через Hop Limit в Kubernetes и защита.</p>
-            <span class="post-link">Читать →</span>
-          </a>
-          <a class="post reveal spot" href="https://t.me/phant0m_BIO_channel/51" target="_blank" rel="noopener">
-            <span class="post-tag t-cyan">#инструменты</span>
-            <h3>Caido: Rust-замена Burp Suite за 50 МБ RAM</h3>
-            <p>Клиент-серверная архитектура, язык QSL и запуск в Docker за 10 секунд.</p>
-            <span class="post-link">Читать →</span>
-          </a>
-          <a class="post reveal spot" href="https://t.me/phant0m_BIO_channel/55" target="_blank" rel="noopener">
-            <span class="post-tag t-violet">#архитектура</span>
-            <h3>Cloud Exit: как 37signals сэкономили $3.2 млн, уйдя из AWS</h3>
-            <p>Своё железо, Kamal вместо Kubernetes и NVMe без лимитов IOPS.</p>
-            <span class="post-link">Читать →</span>
-          </a>
-        </div>
+        <div class="posts" id="channelPosts"><!-- rendered by script.js --></div>
 
         <div class="cta-card reveal">
           <div class="cta-glow" aria-hidden="true"></div>
           <div class="cta-text">
-            <h3>Подпишись на @phant0m_BIO_channel</h3>
-            <p>Реальные 0-day, open-source утилиты с GitHub и кейсы System Design — каждую неделю.</p>
+            <h3 data-i18n="cta.title">Нужен бот, приложение или аудит?</h3>
+            <p data-i18n="cta.sub">Напишите коротко о задаче — оценю сроки, предложу решение и подскажу, на чём можно сэкономить без потери качества.</p>
           </div>
-          <a href="https://t.me/phant0m_BIO_channel" target="_blank" rel="noopener" class="btn btn-light">
+          <a href="https://t.me/whoami_user01" target="_blank" rel="noopener" class="btn btn-light">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6l-3.2 15c-.2 1-.9 1.3-1.8.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.4 13.3l-4.7-1.5c-1-.3-1-1 .2-1.5l18.5-7.1c.9-.3 1.6.2 1.5 1.4z"/></svg>
-            Открыть канал
+            <span data-i18n="cta.btn">Написать @whoami_user01</span>
           </a>
         </div>
       </div>
@@ -291,24 +314,27 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <a href="#top" class="brand"><span class="brand-mark">P</span><span class="brand-name">Phant0m</span></a>
-        <p>Backend &amp; CyberSec Engineer.<br>Открыт к проектам и сотрудничеству.</p>
+        <p data-i18n-html="footer.desc">Fullstack, Telegram &amp; CyberSec Developer.<br>Открыт к заказам и долгосрочному сотрудничеству.</p>
       </div>
       <div class="footer-cols">
         <div>
-          <h5>Навигация</h5>
-          <a href="#projects">Проекты</a><a href="#approach">Подход</a><a href="#stack">Стек</a>
+          <h5 data-i18n="footer.nav">Навигация</h5>
+          <a href="#projects" data-i18n="nav.projects">Проекты</a>
+          <a href="#services" data-i18n="nav.services">Услуги</a>
+          <a href="#approach" data-i18n="nav.approach">Подход</a>
+          <a href="#stack" data-i18n="nav.stack">Стек</a>
         </div>
         <div>
-          <h5>Связь</h5>
-          <a href="https://t.me/whoami_user01" target="_blank" rel="noopener">Telegram</a>
-          <a href="https://t.me/phant0m_BIO_channel" target="_blank" rel="noopener">Канал</a>
+          <h5 data-i18n="footer.contact">Связь</h5>
+          <a href="https://t.me/whoami_user01" target="_blank" rel="noopener">Telegram (@whoami_user01)</a>
+          <a href="https://t.me/phant0m_BIO_channel" target="_blank" rel="noopener" data-i18n="footer.channel">Канал @phant0m_BIO_channel</a>
           <a href="https://github.com/phant0mcyber01-hud" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
     </div>
     <div class="container footer-bottom">
       <span>© 2026 Phant0m</span>
-      <span class="status"><span class="status-dot"></span>Все системы работают</span>
+      <span class="status"><span class="status-dot"></span><span data-i18n="footer.status">Открыт к новым проектам</span></span>
     </div>
   </footer>
 
